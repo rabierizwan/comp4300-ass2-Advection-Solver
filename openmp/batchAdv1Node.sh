@@ -1,15 +1,15 @@
 #!/bin/bash
-#PBS -q express
+#PBS -q normal
 #PBS -j oe
-#PBS -l walltime=00:01:00,mem=32GB
+#PBS -l walltime=00:02:00,mem=32GB
 #PBS -l wd
 #PBS -l ncpus=48
 #
 
 e= #echo
 
-r=100
-M=1000 # may need to be bigger
+r=10
+M=10000 
 N=$M
 
 ps="1 3 6 12 24 48"
